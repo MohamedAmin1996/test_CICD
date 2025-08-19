@@ -1,0 +1,20 @@
+name: First Workflow
+
+# Trigger this workflow on push to main branch
+on:
+  push:
+    branches:
+      - main
+
+    
+
+jobs:
+  say-hello:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v3
+
+      - name: Print file contents
+        run: cat Sometext.txt
